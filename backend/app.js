@@ -22,6 +22,7 @@ const cors = require("cors");
 
 app.use(cors({
   origin: "http://localhost:5173",
+  "https://student-management-system-git-main-bharathis-projects-20b0d190.vercel.app/"
   credentials: true,
 }));
 // Routes
